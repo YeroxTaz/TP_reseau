@@ -6,3 +6,4 @@ id_*
 secrets/
 # Captures réseau brutes (elles contiennent des échanges d'authentification)
 *.pcap
+.DS_Store
