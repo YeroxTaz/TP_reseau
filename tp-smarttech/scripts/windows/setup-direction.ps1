@@ -1,0 +1,1 @@
+pbpaste > scripts/windows/setup-direction.ps1

@@ -1,0 +1,16 @@
+groupes: [glsi, direction]
+
+utilisateurs:
+  - { nom: bouki, groupes: [glsi] }
+  - { nom: toto, groupes: [glsi] }
+  - { nom: dg, groupes: [glsi, direction] }
+
+partages:
+  projets:
+    chemin: /srv/samba/projets
+    acces: { glsi: rw }
+  direction:
+    chemin: /srv/samba/direction
+    acces: { direction: rw }
+  homes:
+    description: dossier personnel, accessible au propriétaire seul
