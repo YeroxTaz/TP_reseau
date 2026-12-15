@@ -63,6 +63,8 @@ Aucun mot de passe n'apparaît dans les captures ni dans ce rapport : les mots d
 
 srv est le serveur : une carte vers Internet (mode Shared d'UTM, 192.168.64.3) et une carte Host Only (192.168.56.10). cli-linux, sur le seul réseau Host Only, reçoit 192.168.56.50 par DHCP. PC-WIN est le poste Windows 11, en 192.168.56.1 sur le même réseau.
 
+Deux écarts avec le sujet, dus au fonctionnement d'UTM (le logiciel de machines virtuelles du Mac). Le sujet demande une carte en pont (bridge) sur srv : nous utilisons le mode Shared d'UTM, qui donne aussi l'accès à Internet. PC-WIN a de même une seconde carte en mode Shared (192.168.64.12) en plus de sa carte Host Only. La règle absolue est respectée : Kea n'écoute que sur la carte Host Only (enp0s2).
+
 ```
                 +--------------------------------+
                 |  Internet (UTM, mode Shared)   |
