@@ -1,1 +1,1 @@
-pbpaste > scripts/windows/setup-direction.ps1
+pbpaste | tr -d '\r' > ~/Documents/TP_reseau/tp-smarttech/scripts/windows/setup-direction.ps1
